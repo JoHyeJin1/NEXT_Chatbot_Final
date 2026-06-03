@@ -9,6 +9,10 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@ai-sdk/openai": "^3.0.67",
+    "@ai-sdk/react": "^3.0.197",
+    "@supabase/supabase-js": "^2.107.0",
+    "ai": "^6.0.195",
     "next": "16.2.7",
     "react": "19.2.4",
     "react-dom": "19.2.4"
