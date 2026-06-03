@@ -1,6 +1,6 @@
 // app/api/chat/route.ts
 import { openai } from '@ai-sdk/openai';
-import { streamText, embed } from 'ai';
+import { streamText, embed, convertToModelMessages } from 'ai';
 import { createClient } from '@supabase/supabase-js';
 import { z } from 'zod';
 
@@ -129,5 +129,5 @@ ${ragContext || '특별한 참고 지식 없음. 자유롭게 억까를 시전�
     },
   });
 
-  return result.toTextStreamResponse();
+  return result.toUIMessageStreamResponse();
 }
